@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Экзаменационные вопросы</title>
+  <link rel="stylesheet" href="ex.css">
+</head>
+<body>
+
+<h1>Экзаменационные вопросы</h1>
+
+<div class="controls">
+  <button id="startStudy">Режим подготовки</button>
+  <label style="margin-left:12px">Перейти к вопросу: <input id="jumpNumber" type="number" min="1" style="width:70px"></label>
+  <button id="jumpBtn">Перейти</button>
+  <label style="margin-left:12px">Экзамен, вопросов: <input id="examCount" type="number" min="1" max="100" value="5" style="width:70px"></label>
+  <button id="startExam">Начать экзамен</button>
+</div>
+
+<div id="study" class="hidden">
+  <h2 id="counter"></h2>
+  <div id="progressWrap" style="margin:6px 0">
+    <progress id="progressBar" value="0" max="100" style="width:70%"></progress>
+    <span id="progressText" style="margin-left:8px"></span>
+  </div>
+
+  <div class="card">
+    <h3 id="question"></h3>
+    <p id="answer" class="hidden"></p>
+  </div>
+
+  <div class="buttons">
+    <button id="show">Показать ответ</button>
+    <div id="choices" style="margin-top:8px"></div>
+    <button id="next" style="display:none; margin-top:8px">Далее</button>
+  </div>
+</div>
+
+<script src="js/questions.js"></script>
+<script src="ex.js"></script>
+<script src="./js/questions_1_481.js"></script>
+
+</body>
+</html>
+
